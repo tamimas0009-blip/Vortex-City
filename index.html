@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vortex City RP | قوانين ودستور السيرفر</title>
-    <!-- تحميل خط Cairo و Tajawal من Google Fonts -->
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-    <!-- تحميل مكتبة Tailwind CSS -->
+    
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- تحميل مكتبة FontAwesome للأيقونات -->
+   
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <script>
@@ -49,16 +49,16 @@
 </head>
 <body class="bg-[#08090e] text-slate-200 font-cairo antialiased selection:bg-purple-600 selection:text-white overflow-x-hidden">
 
-    <!-- خلفية ضبابية مضيئة (Cyberpunk Glow Effects) -->
+    
     <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
         <div class="absolute -top-40 -right-40 w-96 h-96 bg-purple-600/20 rounded-full blur-[120px] animate-pulse-slow"></div>
         <div class="absolute top-1/3 -left-40 w-96 h-96 bg-cyan-500/15 rounded-full blur-[120px] animate-pulse-slow"></div>
         <div class="absolute -bottom-40 right-1/4 w-96 h-96 bg-purple-800/15 rounded-full blur-[130px]"></div>
-        <!-- شبكة خلفية خفيفة -->
+       
         <div class="absolute inset-0 bg-[linear-gradient(to_right,#1f233622_1px,transparent_1px),linear-gradient(to_bottom,#1f233622_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
     </div>
 
-    <!-- إشعار منبثق (Toast Notification) -->
+    
     <div id="toast" class="fixed bottom-6 left-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
         <div class="flex items-center gap-3 bg-[#131626]/95 backdrop-blur-md border border-cyan-500/50 text-white px-5 py-3.5 rounded-2xl shadow-[0_0_25px_rgba(6,182,212,0.3)]">
             <div class="w-8 h-8 rounded-full bg-cyan-500/20 flex items-center justify-center text-cyan-400">
@@ -71,15 +71,15 @@
         </div>
     </div>
 
-    <!-- الشريط العلوي (Navbar) -->
+    
     <header class="sticky top-0 z-40 bg-[#08090e]/80 backdrop-blur-xl border-b border-white/5">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <!-- الشعار (Brand Logo) -->
+               
                 <a href="#" class="flex items-center gap-3 group">
                     <div class="relative w-11 h-11 rounded-xl bg-gradient-to-br from-purple-600 to-cyan-500 p-[2px] shadow-[0_0_20px_rgba(139,92,246,0.4)] group-hover:shadow-[0_0_30px_rgba(6,182,212,0.6)] transition-all duration-300">
                         <div class="w-full h-full bg-[#0b0d15] rounded-[10px] flex items-center justify-center">
-                            <!-- أيقونة SVG مخصصة للسيرفر -->
+                           
                             <svg class="w-6 h-6 text-cyan-400 group-hover:rotate-180 transition-transform duration-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M12 2a10 10 0 1 0 10 10"/>
                                 <path d="M12 12a5 5 0 1 0-5-5"/>
@@ -96,7 +96,7 @@
                     </div>
                 </a>
 
-                <!-- روابط التنقل السريع (سطح المكتب) -->
+                
                 <nav class="hidden md:flex items-center gap-1 lg:gap-2 bg-white/[0.03] border border-white/5 px-3 py-1.5 rounded-2xl">
                     <a href="#home" class="px-4 py-2 rounded-xl text-sm font-bold text-white hover:bg-white/5 transition">الرئيسية</a>
                     <button onclick="selectCategoryFromNav('general')" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-300 hover:text-white hover:bg-white/5 transition">القوانين العامة</button>
@@ -105,13 +105,13 @@
                     <button onclick="selectCategoryFromNav('safezones')" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-300 hover:text-white hover:bg-white/5 transition">المناطق الآمنة</button>
                 </nav>
 
-                <!-- زر الديسكورد + قائمة الجوال -->
+               
                 <div class="flex items-center gap-3">
                     <a href="https://discord.gg/bu9vpkgrY" target="_blank" rel="noopener noreferrer" onclick="handleServerLink()" class="flex items-center gap-2 bg-[#5865F2] hover:bg-[#4752C4] text-white font-bold text-sm px-4 sm:px-5 py-2.5 rounded-xl shadow-[0_0_20px_rgba(88,101,242,0.4)] hover:shadow-[0_0_25px_rgba(88,101,242,0.6)] transition-all active:scale-95">
                         <i class="fa-brands fa-discord text-lg"></i>
                         <span class="hidden sm:inline">رابط السيرفر</span>
                     </a>
-                    <!-- زر قائمة الجوال -->
+                    
                     <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-slate-200 hover:bg-white/10">
                         <i class="fa-solid fa-bars text-lg"></i>
                     </button>
@@ -119,7 +119,7 @@
             </div>
         </div>
 
-        <!-- القائمة المنسدلة للجوال -->
+       
         <div id="mobile-menu" class="hidden md:hidden bg-[#0c0e17]/95 backdrop-blur-xl border-b border-white/10 px-4 pt-2 pb-5 space-y-2">
             <a href="#home" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-bold bg-white/5 text-white">الرئيسية</a>
             <button onclick="selectCategoryFromNav('general'); toggleMobileMenu()" class="w-full text-right px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-white/5">القوانين العامة (RP)</button>
@@ -129,10 +129,10 @@
         </div>
     </header>
 
-    <!-- القسم الرئيسي (Hero Section) -->
+   
     <section id="home" class="relative z-10 pt-14 pb-20 sm:pt-20 sm:pb-24 px-4 sm:px-6 lg:px-8">
         <div class="max-w-5xl mx-auto text-center">
-            <!-- شارة حالة السيرفر المباشرة -->
+           
             <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-md mb-8 shadow-lg">
                 <span class="relative flex h-3 w-3">
                     <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
@@ -143,7 +143,7 @@
                 <span class="text-xs sm:text-sm font-extrabold text-cyan-400" dir="ltr"></span>
             </div>
 
-            <!-- العنوان الرئيسي -->
+           
             <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-tight mb-6">
                 مرحباً بك في
                 <span class="block sm:inline bg-gradient-to-l from-purple-400 via-fuchsia-400 to-cyan-400 bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(139,92,246,0.3)]">
@@ -151,14 +151,14 @@
                 </span>
             </h1>
 
-            <!-- الوصف -->
+           
             <p class="max-w-2xl mx-auto text-base sm:text-xl text-slate-400 font-tajawal leading-relaxed mb-10">
                 تجربة حياة واقعية متكاملة في عالم <span class="text-white font-bold">FiveM</span>. التزامك بقوانين المدينة ودستور الرول بلاي يضمن لك وللجميع تجربة لعب احترافية وممتعة خالية من المخالفات.
             </p>
 
-            <!-- أزرار التفاعل (رابط السيرفر + القوانين) -->
+           
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <!-- زر رابط السيرفر (نسخ وفتح الديسكورد) -->
+              
                 <a href="" target="_blank" rel="noopener noreferrer" onclick="handleServerLink()" class="w-full sm:w-auto group relative flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-gradient-to-l from-purple-600 to-cyan-600 hover:from-purple-500 hover:to-cyan-500 text-white font-extrabold text-base shadow-[0_0_30px_rgba(139,92,246,0.4)] hover:shadow-[0_0_40px_rgba(6,182,212,0.5)] transition-all duration-300 active:scale-95">
                     <i class="fa-brands fa-discord text-xl text-cyan-200"></i>
                     <span> تصفح المتجر</span>
@@ -166,14 +166,14 @@
                     <i class="fa-solid fa-arrow-up-right-from-square text-xs text-white/80 group-hover:scale-110 transition-transform"></i>
                 </a>
 
-                <!-- زر الانتقال السريع للقوانين -->
+                
                 <a href="#rules-hub" class="w-full sm:w-auto flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-purple-500/40 text-white font-bold text-base transition-all active:scale-95">
                     <i class="fa-solid fa-book-open text-purple-400"></i>
                     <span>تصفح  القوانين</span>
                 </a>
             </div>
 
-            <!-- إحصائيات سريعة تحت الهيرو -->
+            
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto mt-16">
                 <div class="bg-[#11131f]/70 backdrop-blur-md border border-white/5 rounded-2xl p-4">
                     <div class="text-2xl font-black text-purple-400 mb-1">+45</div>
@@ -195,10 +195,10 @@
         </div>
     </section>
 
-    <!-- مركز القوانين التفاعلي (Rules Hub) -->
+    
     <main id="rules-hub" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
         
-        <!-- رأس القسم + شريط البحث الفوري -->
+       
         <div class="bg-[#11131f]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-6 sm:p-8 mb-8 shadow-2xl">
             <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
                 <div>
@@ -210,7 +210,7 @@
                     <p class="text-sm text-slate-400 mt-1">جهلك بالقانون لا يعفيك من العقوبة — اقرأ القوانين بعناية قبل دخول المدينة.</p>
                 </div>
 
-                <!-- مربع البحث المباشر -->
+               
                 <div class="relative w-full lg:w-96">
                     <div class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none text-slate-400">
                         <i class="fa-solid fa-magnifying-glass"></i>
@@ -228,7 +228,7 @@
                 </div>
             </div>
 
-            <!-- أزرار التبويبات (Category Tabs) -->
+            
             <div class="flex flex-wrap gap-2.5" id="category-tabs">
                 <button onclick="setCategory('all')" data-cat="all" class="tab-btn flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-gradient-to-l from-purple-600 to-cyan-600 text-white shadow-lg">
                     <i class="fa-solid fa-layer-group"></i>
@@ -258,7 +258,7 @@
             </div>
         </div>
 
-        <!-- تنبيه جدول أعداد السرقات السريع (يظهر عند اختيار الكل أو الإجرام) -->
+        
         <div id="heist-table-card" class="bg-gradient-to-l from-rose-950/30 via-[#11131f] to-[#11131f] border border-rose-500/20 rounded-3xl p-6 mb-8">
             <div class="flex items-center gap-3 mb-4">
                 <div class="w-10 h-10 rounded-xl bg-rose-500/20 flex items-center justify-center text-rose-400">
@@ -314,12 +314,12 @@
             </div>
         </div>
 
-        <!-- حاوية عرض بطاقات القوانين (Rules Container) -->
+      
         <div id="rules-container" class="space-y-4">
-            <!-- يتم توليد البطاقات تلقائياً عبر الجافاسكربت -->
+          
         </div>
 
-        <!-- رسالة عدم وجود نتائج بحث -->
+       
         <div id="no-results" class="hidden text-center py-16 bg-[#11131f]/60 border border-white/5 rounded-3xl">
             <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-white/5 flex items-center justify-center text-slate-400 text-2xl">
                 <i class="fa-solid fa-magnifying-glass-minus"></i>
@@ -333,7 +333,7 @@
 
     </main>
 
-    <!-- قسم إرشادات الرول بلاي والتبليغ (RP Etiquette & Reporting) -->
+    
     <section class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
         <div class="text-center mb-10">
             <span class="text-xs font-extrabold text-purple-400 uppercase tracking-widest">إرشادات هامة للاعبين</span>
@@ -341,7 +341,7 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- بطاقة 1 -->
+           
             <div class="bg-[#11131f]/80 backdrop-blur-md border border-white/10 hover:border-purple-500/40 rounded-3xl p-6 transition-all group">
                 <div class="w-12 h-12 rounded-2xl bg-purple-500/15 text-purple-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
                     <i class="fa-solid fa-video"></i>
@@ -352,7 +352,7 @@
                 </p>
             </div>
 
-            <!-- بطاقة 2 -->
+            
             <div class="bg-[#11131f]/80 backdrop-blur-md border border-white/10 hover:border-cyan-500/40 rounded-3xl p-6 transition-all group">
                 <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
                     <i class="fa-solid fa-theater-masks"></i>
@@ -363,7 +363,7 @@
                 </p>
             </div>
 
-            <!-- بطاقة 3 -->
+           
             <div class="bg-[#11131f]/80 backdrop-blur-md border border-white/10 hover:border-emerald-500/40 rounded-3xl p-6 transition-all group">
                 <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
                     <i class="fa-solid fa-headset"></i>
@@ -376,7 +376,7 @@
         </div>
     </section>
 
-    <!-- التذييل (Footer) -->
+
     <footer class="relative z-10 border-t border-white/10 bg-[#06070b]/90 backdrop-blur-xl">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="flex flex-col md:flex-row items-center justify-between gap-6">
@@ -405,11 +405,11 @@
         </div>
     </footer>
 
-    <!-- البيانات والمنطق البرمجي (JavaScript) -->
+    
     <script>
-        // قاعدة بيانات قوانين سيرفر Vortex City
+        
         const rulesData = [
-            // --- القوانين العامة (General Rules) ---
+         
             {
                 id: 'GEN-01',
                 code: 'RDM',
@@ -637,13 +637,13 @@
         let currentCategory = 'all';
         let currentSearch = '';
 
-        // تهيئة العدادات وعرض القوانين عند تحميل الصفحة
+        
         document.addEventListener('DOMContentLoaded', () => {
             updateCategoryCounts();
             renderRules();
         });
 
-        // تحديث أعداد القوانين في الأزرار
+        
         function updateCategoryCounts() {
             document.getElementById('count-all').textContent = rulesData.length;
             document.getElementById('count-general').textContent = rulesData.filter(r => r.category === 'general').length;
@@ -652,11 +652,11 @@
             document.getElementById('count-safezones').textContent = rulesData.filter(r => r.category === 'safezones').length;
         }
 
-        // تغيير القسم النشط
+    
         function setCategory(category) {
             currentCategory = category;
 
-            // تحديث مظهر الأزرار
+            
             const buttons = document.querySelectorAll('.tab-btn');
             buttons.forEach(btn => {
                 if (btn.dataset.cat === category) {
@@ -666,7 +666,7 @@
                 }
             });
 
-            // إظهار أو إخفاء جدول السرقات حسب التبويب
+            
             const heistTable = document.getElementById('heist-table-card');
             if (category === 'all' || category === 'crime') {
                 heistTable.classList.remove('hidden');
@@ -683,7 +683,6 @@
             document.getElementById('rules-hub').scrollIntoView({ behavior: 'smooth' });
         }
 
-        // معالجة البحث المباشر
         function handleSearch(query) {
             currentSearch = query.trim().toLowerCase();
             const clearBtn = document.getElementById('clear-search');
@@ -697,7 +696,7 @@
             renderRules();
         }
 
-        // مسح البحث
+          
         function clearSearch() {
             const input = document.getElementById('search-input');
             input.value = '';
@@ -705,7 +704,7 @@
             input.focus();
         }
 
-        // تحديد لون شارة العقوبة
+            
         function getPenaltyBadgeStyle(level) {
             switch (level) {
                 case 'high':
@@ -717,7 +716,7 @@
             }
         }
 
-        // رسم وعرض بطاقات القوانين
+           
         function renderRules() {
             const container = document.getElementById('rules-container');
             const noResults = document.getElementById('no-results');
@@ -802,7 +801,6 @@
             `).join('');
         }
 
-        // فتح/إغلاق تفاصيل القانون
         function toggleAccordion(id) {
             const body = document.getElementById(`body-${id}`);
             const icon = document.getElementById(`icon-${id}`);
@@ -816,27 +814,26 @@
             }
         }
 
-        // فتح/إغلاق قائمة الجوال
+        
         function toggleMobileMenu() {
             const menu = document.getElementById('mobile-menu');
             menu.classList.toggle('hidden');
         }
 
-        // نسخ وفتح رابط السيرفر (الديسكورد)
+         
         function handleServerLink() {
             const link = 'https://discord.gg/bu9vpkgrY';
             copyToClipboard(link);
             showToast('تم نسخ رابط السيرفر!', 'جاري فتح ديسكورد Vortex City: discord.gg/bu9vpkgrY');
         }
 
-        // نسخ نص قانون محدد
         function copyRuleText(code, title, summary) {
             const text = `[Vortex City RP] قانون (${code}) - ${title}: ${summary}`;
             copyToClipboard(text);
             showToast(`تم نسخ قانون ${code}`, 'يمكنك لصقه الآن في المحادثة أو التذكرة.');
         }
 
-        // دالة نسخ متوافقة مع جميع المتصفحات والـ iFrames
+        
         function copyToClipboard(text) {
             const textarea = document.createElement('textarea');
             textarea.value = text;
@@ -852,7 +849,7 @@
             document.body.removeChild(textarea);
         }
 
-        // إظهار الإشعار المنبثق (Toast)
+     
         let toastTimeout;
         function showToast(title, desc) {
             const toast = document.getElementById('toast');
